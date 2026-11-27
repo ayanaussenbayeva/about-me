@@ -1,14 +1,14 @@
 # Ayana Ussenbayeva: personal page
 
-A one-page site about my work in NLP: what I build, how I debug models, my thesis and my IEEE paper.
+A one-page site about me: interests, education, projects and what I want to learn. Dark theme, an interactive BIO tagging card, project cards and short sections.
 
-The headline is tagged the way my named entity recognition models tag text (`PER`, `LOC`, `LANG`).
+The headline is tagged with entity types from KazNERD, an open Kazakh NER dataset (`PERSON`, `GPE`, `LANGUAGE`). The bar chart uses tags from my own dataset (`ROUTE_NUM`, `STREET_NAME`).
 
 ## Stack
 
 - Next.js (App Router) and React
 - Plain CSS, no UI library
-- Self-hosted fonts: Bitter and Fira Sans (SIL Open Font License, see `public/fonts`)
+- Self-hosted fonts: Fira Sans (SIL Open Font License) and DejaVu Sans Mono (see `public/fonts`)
 - Deployed on Vercel
 
 ## Run locally
@@ -23,6 +23,8 @@ Then open http://localhost:3000.
 ## Edit the content
 
 All text and links live in `content.js`. A link left as `""` is hidden on the page.
+
+Optional photo: put the file in `public/` (for example `public/photo.jpg`) and set `photo = "/photo.jpg"` in `content.js`. It appears as a round avatar next to the status badge at the top.
 
 ## Add a language
 
